@@ -1,18 +1,16 @@
 {
   "name": "techstarts",
   "version": "1.0.0",
-  "main": "index.js",
+  "private": true,
+  "description": "Kids Dev App – frontend + backend monorepo",
   "scripts": {
-    "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
-    "web": "expo start --web"
-  },
-  "dependencies": {
-    "expo": "~55.0.5",
-    "expo-status-bar": "~55.0.4",
-    "react": "19.2.0",
-    "react-native": "0.83.2"
-  },
-  "private": true
+    "frontend": "cd frontend && npm start",
+    "frontend:android": "cd frontend && npm run expo",
+    "frontend:ios": "cd frontend && npm run expo",
+    "android": "cd frontend && npm run expo",
+    "ios": "cd frontend && npm run expo",
+    "start": "cd frontend && npm start",
+    "backend": "cd backend && npm run dev",
+    "install:all": "cd frontend && npm install && cd ../backend && npm install"
+  }
 }

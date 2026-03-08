@@ -1,0 +1,40 @@
+/**
+ * Tasarım hissi: sıcak, güven veren, sade, modern, anne dostu.
+ * Ana turuncu: #FFA500. İkincil vurgu: #FF4500.
+ */
+export const colors = {
+  primary: '#FFA500',
+  accent: '#FF4500',
+  yellow: '#FFFF00',
+  orange: { 500: '#FFA500', 600: '#FF4500' },
+  gold: '#FFD700',
+  primaryPink: '#ffccd9',
+  primaryPurple: '#c5b4e3',
+  primaryBlue: '#a8d4e6',
+  cream: '#fff8f0',
+  white: '#ffffff',
+  backgroundLight: '#fffbf7',
+  backgroundDark: '#2d2438',
+  pastelPink: '#ffe4e9',
+  pastelOrange: '#ffedd5',
+  pastelPurple: '#e6d9f2',
+  pastelBlue: '#d4eaf5',
+  slate: {
+    50: '#f8fafc',
+    100: '#f1f5f9',
+    200: '#e2e8f0',
+    300: '#cbd5e1',
+    400: '#94a3b8',
+    500: '#64748b',
+    600: '#475569',
+    700: '#334155',
+    800: '#1e293b',
+    900: '#0f172a',
+  },
+  success: '#7bc9a3',
+  successLight: '#d4f0e3',
+  cardShadow: 'rgba(0,0,0,0.06)',
+  blue: { 400: '#7eb8da', 500: '#5a9fc9' },
+  amber: { 400: '#FFD700' },
+  emerald: { 400: '#7bc9a3' },
+};

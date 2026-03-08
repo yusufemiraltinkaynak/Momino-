@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "techstarts",
+    "slug": "techstarts",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/images/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f8f7f6"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#f8f7f6"
+      }
+    }
+  }
+}
