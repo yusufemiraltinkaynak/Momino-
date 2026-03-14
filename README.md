@@ -99,3 +99,9 @@ Ardından emülatörü tekrar başlat, `frontend` → `npm run expo` → **`a`**
 | Backend’i başlat | `backend` | `npm run dev` |
 
 **Demo giriş:** `demo@momino.com` / `demo123`
+
+## Contributors
+
+[Meryem Süeda Murat](https://github.com/meryemmsued)  
+[Yusuf Emir Altınkaynak](https://github.com/yusufemiraltinkaynak)  
+[Ata Baş](https://github.com/AtaBass)
